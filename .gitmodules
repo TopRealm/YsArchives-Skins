@@ -5,6 +5,8 @@
 [submodule "Gongbi"]
 	path = Gongbi
 	url = https://git.qiuwen.net.cn/Qiuwen/mediawiki-skins-Gongbi
+	branch = master
 [submodule "Citizen"]
 	path = Citizen
 	url = https://git.qiuwen.net.cn/Fork/mediawiki-skins-Citizen.git
+	branch = main
